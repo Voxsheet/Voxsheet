@@ -11,6 +11,6 @@ PDFs, images, calculators, converters, developer, business and education tools. 
 
 ## Today's tools — Dec 17, 2026
 
-- Nutrition: [Nutrition Label Maker](https://voxsheet.com/business/nutrition-label-maker) · [Recipe Nutrition Calculator](https://voxsheet.com/food/recipe-nutrition-calculator)
+- Nutrition: [Nutrition Label Maker](https://voxsheet.com/food-tools/nutrition-label-maker)
 - VRAM: [LLM VRAM Calculator](https://voxsheet.com/ai-tools/llm-vram-calculator)
 - API & MCP guide: https://voxsheet.com/guides/api
