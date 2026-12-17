@@ -13,4 +13,6 @@ PDFs, images, calculators, converters, developer, business and education tools. 
 
 - Nutrition: [Nutrition Label Maker](https://voxsheet.com/food-tools/nutrition-label-maker)
 - VRAM: [LLM VRAM Calculator](https://voxsheet.com/ai-tools/llm-vram-calculator)
+- Keyboard: [Keyboard Tester](https://voxsheet.com/developer-tools/keyboard-tester) — press every key and see which ones work, plus how many keys your keyboard registers at once (ghosting/rollover check). Free, no sign-up, runs in your browser.
+- Uptime: [Uptime SLA Calculator](https://voxsheet.com/developer-tools/uptime-sla-calculator) — see how much downtime 99.9% uptime really allows, your remaining error budget, and the standard SLA comparison table. Free, no sign-up.
 - API & MCP guide: https://voxsheet.com/guides/api
