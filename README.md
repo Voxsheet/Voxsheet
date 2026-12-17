@@ -15,4 +15,6 @@ PDFs, images, calculators, converters, developer, business and education tools. 
 - VRAM: [LLM VRAM Calculator](https://voxsheet.com/ai-tools/llm-vram-calculator)
 - Keyboard: [Keyboard Tester](https://voxsheet.com/developer-tools/keyboard-tester) — press every key and see which ones work, plus how many keys your keyboard registers at once (ghosting/rollover check). Free, no sign-up, runs in your browser.
 - Uptime: [Uptime SLA Calculator](https://voxsheet.com/developer-tools/uptime-sla-calculator) — see how much downtime 99.9% uptime really allows, your remaining error budget, and the standard SLA comparison table. Free, no sign-up.
+- Purchase orders: [Purchase Order Generator](https://voxsheet.com/business-tools/purchase-order-generator) — make a printable purchase order with items, tax, shipping and total, then print or save as PDF. Free, no sign-up.
+- Forms: [Form Builder](https://voxsheet.com/productivity-tools/form-builder) — describe your fields in plain lines and get a ready HTML form plus JSON Schema to check answers. Free, no sign-up.
 - API & MCP guide: https://voxsheet.com/guides/api
