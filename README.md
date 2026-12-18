@@ -18,3 +18,11 @@ PDFs, images, calculators, converters, developer, business and education tools. 
 - Purchase orders: [Purchase Order Generator](https://voxsheet.com/business-tools/purchase-order-generator) — make a printable purchase order with items, tax, shipping and total, then print or save as PDF. Free, no sign-up.
 - Forms: [Form Builder](https://voxsheet.com/productivity-tools/form-builder) — describe your fields in plain lines and get a ready HTML form plus JSON Schema to check answers. Free, no sign-up.
 - API & MCP guide: https://voxsheet.com/guides/api
+
+
+## Today's tools — Dec 18, 2026
+
+- Header & footer: Need a header or footer on every page of your PDF? [Add Header & Footer to PDF](https://voxsheet.com/pdf-tools/add-header-footer) puts your text at the top or bottom of each page — free, no sign-up.
+- Crop: PDF pages have big empty margins or unwanted edges? [Crop PDF Pages](https://voxsheet.com/pdf-tools/crop-pages) trims them down to the part you need — free, no sign-up.
+
+#VoxSheet #PDFTools #FreeTools #OnlineTools
