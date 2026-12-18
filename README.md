@@ -28,3 +28,12 @@ PDFs, images, calculators, converters, developer, business and education tools. 
 - Need only a few pages from a big PDF? **Extract Pages from PDF** keeps just the pages you pick in a new PDF — free, no sign-up: https://voxsheet.com/pdf-tools/extract-pages
 
 #VoxSheet #PDFTools #FreeTools #OnlineTools
+
+
+
+## Today's tools — Dec 18, 2026: Reorder PDF Pages + Repair PDF
+
+- PDF pages in the wrong order? **Reorder PDF Pages** lets you move pages into the right order. Free, no sign-up: https://voxsheet.com/pdf-tools/reorder-pages
+- PDF file will not open or looks damaged? **Repair PDF** helps you fix a broken PDF file. Free, no sign-up: https://voxsheet.com/pdf-tools/repair-pdf
+
+#VoxSheet #PDFTools #FreeTools #OnlineTools
