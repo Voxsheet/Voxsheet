@@ -24,5 +24,7 @@ PDFs, images, calculators, converters, developer, business and education tools. 
 
 - Header & footer: Need a header or footer on every page of your PDF? [Add Header & Footer to PDF](https://voxsheet.com/pdf-tools/add-header-footer) puts your text at the top or bottom of each page — free, no sign-up.
 - Crop: PDF pages have big empty margins or unwanted edges? [Crop PDF Pages](https://voxsheet.com/pdf-tools/crop-pages) trims them down to the part you need — free, no sign-up.
+- Extra pages in your PDF that you do not want to send? **Delete Pages from PDF** removes the pages you list and gives you a clean new PDF — free, no sign-up: https://voxsheet.com/pdf-tools/delete-pages
+- Need only a few pages from a big PDF? **Extract Pages from PDF** keeps just the pages you pick in a new PDF — free, no sign-up: https://voxsheet.com/pdf-tools/extract-pages
 
 #VoxSheet #PDFTools #FreeTools #OnlineTools
