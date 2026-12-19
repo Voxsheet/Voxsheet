@@ -37,3 +37,11 @@ PDFs, images, calculators, converters, developer, business and education tools. 
 - PDF file will not open or looks damaged? **Repair PDF** helps you fix a broken PDF file. Free, no sign-up: https://voxsheet.com/pdf-tools/repair-pdf
 
 #VoxSheet #PDFTools #FreeTools #OnlineTools
+
+
+## Today's tools — Dec 19, 2026
+
+- Two versions of a PDF and not sure what changed? **Compare PDFs** shows you the differences side by side — free, no sign-up: https://voxsheet.com/pdf-tools/compare-pdfs
+- Need to fill in a PDF form but don't want to print it? **Fill Out a PDF Form** lets you type straight into the form — free, no sign-up: https://voxsheet.com/pdf-tools/fill-pdf-forms
+
+#VoxSheet #PDFTools #FreeTools #OnlineTools
