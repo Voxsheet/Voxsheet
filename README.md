@@ -45,3 +45,7 @@ PDFs, images, calculators, converters, developer, business and education tools. 
 - Need to fill in a PDF form but don't want to print it? **Fill Out a PDF Form** lets you type straight into the form — free, no sign-up: https://voxsheet.com/pdf-tools/fill-pdf-forms
 
 #VoxSheet #PDFTools #FreeTools #OnlineTools
+
+
+- **Flatten PDF** — Filled in a PDF form and worried someone could change your answers? Flatten PDF locks the filled-in values onto the page so they stay visible but can no longer be edited. Free, no sign-up: https://voxsheet.com/pdf-tools/flatten #VoxSheet #PDFTools #FreeTools #OnlineTools
+- **Extract Images from PDF** — Need the pictures inside a PDF without blurry screenshots? Extract Images from PDF pulls the real embedded pictures out as PNG files in a ZIP. Free, no sign-up: https://voxsheet.com/pdf-tools/extract-images #VoxSheet #PDFTools #FreeTools #OnlineTools
