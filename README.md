@@ -49,3 +49,6 @@ PDFs, images, calculators, converters, developer, business and education tools. 
 
 - **Flatten PDF** — Filled in a PDF form and worried someone could change your answers? Flatten PDF locks the filled-in values onto the page so they stay visible but can no longer be edited. Free, no sign-up: https://voxsheet.com/pdf-tools/flatten #VoxSheet #PDFTools #FreeTools #OnlineTools
 - **Extract Images from PDF** — Need the pictures inside a PDF without blurry screenshots? Extract Images from PDF pulls the real embedded pictures out as PNG files in a ZIP. Free, no sign-up: https://voxsheet.com/pdf-tools/extract-images #VoxSheet #PDFTools #FreeTools #OnlineTools
+
+- Need the words out of a PDF without retyping them? **PDF to Text Converter** pulls the text from every page so you can copy it or save it as a .txt file — free, no sign-up: https://voxsheet.com/pdf-tools/pdf-to-text #VoxSheet #PDFTools #FreeTools #OnlineTools
+- Small typo or wrong word in a PDF? **Edit PDF Text** lets you cover the old text and write the new text on top, or add a text box anywhere — free, no sign-up: https://voxsheet.com/pdf-tools/edit-pdf-text #VoxSheet #PDFTools #FreeTools #OnlineTools
