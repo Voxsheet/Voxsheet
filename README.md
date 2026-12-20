@@ -43,6 +43,8 @@ PDFs, images, calculators, converters, developer, business and education tools. 
 
 - **PDF to EPUB Converter** — Want to read a PDF book on your e-reader? This turns your PDF into an EPUB ebook that fits your screen, free, no sign-up. It keeps the text only, so images and layout are not carried over: https://voxsheet.com/pdf-tools/pdf-to-epub
 - **PDF to HTML Converter** — Need the words from a PDF as a web page? This turns your PDF into a clean HTML file you can open in any browser, free, no sign-up. It keeps the text only, so images and layout are not carried over: https://voxsheet.com/pdf-tools/pdf-to-html
+-  **PDF to PowerPoint Converter** - Need your PDF as slides you can edit? This turns each page into one 16:9 text slide in a real .pptx file - text only, no images or original layout, so it is a starting point to restyle. Free, no sign-up: https://voxsheet.com/pdf-tools/pdf-to-powerpoint
+-  **Resize PDF Pages** - PDF pages the wrong size for printing or sharing? This changes every page to A4, Letter, Legal or a custom size, rescaled to fit without stretching. Free, no sign-up: https://voxsheet.com/pdf-tools/resize-pages
 
 #VoxSheet #PDFTools #FreeTools #OnlineTools
 
