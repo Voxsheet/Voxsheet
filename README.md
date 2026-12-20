@@ -45,6 +45,8 @@ PDFs, images, calculators, converters, developer, business and education tools. 
 - **PDF to HTML Converter** — Need the words from a PDF as a web page? This turns your PDF into a clean HTML file you can open in any browser, free, no sign-up. It keeps the text only, so images and layout are not carried over: https://voxsheet.com/pdf-tools/pdf-to-html
 -  **PDF to PowerPoint Converter** - Need your PDF as slides you can edit? This turns each page into one 16:9 text slide in a real .pptx file - text only, no images or original layout, so it is a starting point to restyle. Free, no sign-up: https://voxsheet.com/pdf-tools/pdf-to-powerpoint
 -  **Resize PDF Pages** - PDF pages the wrong size for printing or sharing? This changes every page to A4, Letter, Legal or a custom size, rescaled to fit without stretching. Free, no sign-up: https://voxsheet.com/pdf-tools/resize-pages
+- **Split PDF by Bookmarks or Size** - Big PDF too large to email, or need one file per chapter? It splits by bookmarks, every N pages, or under a target size. Free, no sign-up: https://voxsheet.com/pdf-tools/split-by-bookmarks
+- **Remove PDF Metadata** - Sharing a PDF but hidden title/author info is still inside it? It strips title, author, subject, keywords and similar hidden info before you share (page content itself is untouched). Free, no sign-up: https://voxsheet.com/pdf-tools/remove-metadata
 
 #VoxSheet #PDFTools #FreeTools #OnlineTools
 
