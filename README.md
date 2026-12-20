@@ -39,6 +39,13 @@ PDFs, images, calculators, converters, developer, business and education tools. 
 #VoxSheet #PDFTools #FreeTools #OnlineTools
 
 
+## Today's tools — Dec 20, 2026
+
+- **PDF to EPUB Converter** — Want to read a PDF book on your e-reader? This turns your PDF into an EPUB ebook that fits your screen, free, no sign-up. It keeps the text only, so images and layout are not carried over: https://voxsheet.com/pdf-tools/pdf-to-epub
+- **PDF to HTML Converter** — Need the words from a PDF as a web page? This turns your PDF into a clean HTML file you can open in any browser, free, no sign-up. It keeps the text only, so images and layout are not carried over: https://voxsheet.com/pdf-tools/pdf-to-html
+
+#VoxSheet #PDFTools #FreeTools #OnlineTools
+
 ## Today's tools — Dec 19, 2026
 
 - Two versions of a PDF and not sure what changed? **Compare PDFs** shows you the differences side by side — free, no sign-up: https://voxsheet.com/pdf-tools/compare-pdfs
