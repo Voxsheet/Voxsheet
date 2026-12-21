@@ -71,3 +71,7 @@ PDFs, images, calculators, converters, developer, business and education tools. 
 - PDF opens fine but printing, copying or editing is blocked? **Unlock PDF** removes those restrictions so you can use your own file normally. Honest note: it only removes restrictions — it cannot crack or open a PDF that needs a password just to open. Free, no sign-up: https://voxsheet.com/pdf-tools/unlock-pdf #VoxSheet #PDFTools #FreeTools #OnlineTools
 - Need to put your signature on a PDF without printing it? **Sign PDF** lets you draw your signature or type your name and place it on the page you choose, free, no sign-up: https://voxsheet.com/pdf-tools/e-sign-pdf — honest note: this is a simple signature image, not a certified digital signature. #VoxSheet #PDFTools #FreeTools #OnlineTools
 - Scanned PDF you cannot search or copy text from? **OCR PDF** reads the printed words and makes the PDF searchable and copyable, free, no sign-up: https://voxsheet.com/pdf-tools/ocr-pdf — English printed text only, always check the recognised text before relying on it. #VoxSheet #PDFTools #FreeTools #OnlineTools
+
+- Many PDF files but you need just one? **Merge PDF** joins them into a single file in the order you choose, free, no sign-up. https://voxsheet.com/pdf-tools/merge
+- Need PDF pages as pictures? **PDF to JPG Converter** turns every page into a JPG image you can download together, free, no sign-up. (The text in the images is not selectable.) https://voxsheet.com/pdf-tools/pdf-to-jpg
+#VoxSheet #PDFTools #FreeTools #OnlineTools
