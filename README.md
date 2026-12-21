@@ -63,3 +63,9 @@ PDFs, images, calculators, converters, developer, business and education tools. 
 
 - Need the words out of a PDF without retyping them? **PDF to Text Converter** pulls the text from every page so you can copy it or save it as a .txt file — free, no sign-up: https://voxsheet.com/pdf-tools/pdf-to-text #VoxSheet #PDFTools #FreeTools #OnlineTools
 - Small typo or wrong word in a PDF? **Edit PDF Text** lets you cover the old text and write the new text on top, or add a text box anywhere — free, no sign-up: https://voxsheet.com/pdf-tools/edit-pdf-text #VoxSheet #PDFTools #FreeTools #OnlineTools
+
+
+## Today's tools — Dec 21, 2026
+
+- Need to hide a name, account number or address before sharing a PDF? **Redact PDF** blacks it out for you. Honest note: secure mode rebuilds pages as images so the text layer is gone; visual mode only paints black boxes and the text may still be extractable. Free, no sign-up: https://voxsheet.com/pdf-tools/redact-pdf #VoxSheet #PDFTools #FreeTools #OnlineTools
+- PDF opens fine but printing, copying or editing is blocked? **Unlock PDF** removes those restrictions so you can use your own file normally. Honest note: it only removes restrictions — it cannot crack or open a PDF that needs a password just to open. Free, no sign-up: https://voxsheet.com/pdf-tools/unlock-pdf #VoxSheet #PDFTools #FreeTools #OnlineTools
