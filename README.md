@@ -87,4 +87,7 @@ Note: the numbers are stamped permanently, and a cover page is not skipped autom
 
 Note: this tool only adds a watermark — it cannot remove one, and a watermark is not a security feature.
 
+- **Annotate PDF** — Need to mark a PDF for someone else to read? Annotate PDF adds real sticky notes and highlights that open as annotations in Acrobat, Preview and Chrome — free, no sign-up: https://voxsheet.com/pdf-tools/annotate-pdf
+- **PDF to Excel Converter** — Need PDF text in a spreadsheet you can edit? PDF to Excel Converter makes a real .xlsx from the text lines — best-effort tables, so complex tables need cleanup, and scans need OCR first — free, no sign-up: https://voxsheet.com/pdf-tools/pdf-to-excel
+
 #VoxSheet #PDFTools #FreeTools #OnlineTools
