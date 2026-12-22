@@ -91,3 +91,8 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 - **PDF to Excel Converter** — Need PDF text in a spreadsheet you can edit? PDF to Excel Converter makes a real .xlsx from the text lines — best-effort tables, so complex tables need cleanup, and scans need OCR first — free, no sign-up: https://voxsheet.com/pdf-tools/pdf-to-excel
 
 #VoxSheet #PDFTools #FreeTools #OnlineTools
+
+- **PDF to Word Converter** — Need the words from a PDF in a document you can edit? PDF to Word Converter extracts the text into an editable Word file. Text only — formatting, images and tables are not preserved, so check the result before using it. Free, no sign-up: https://voxsheet.com/pdf-tools/pdf-to-word
+- **Rotate PDF** — PDF pages sideways or upside down? Rotate PDF turns all pages, or only the pages you pick, by 90, 180 or 270 degrees. Free, no sign-up: https://voxsheet.com/pdf-tools/rotate
+
+#VoxSheet #PDFTools #FreeTools #OnlineTools
