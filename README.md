@@ -75,3 +75,16 @@ PDFs, images, calculators, converters, developer, business and education tools. 
 - Many PDF files but you need just one? **Merge PDF** joins them into a single file in the order you choose, free, no sign-up. https://voxsheet.com/pdf-tools/merge
 - Need PDF pages as pictures? **PDF to JPG Converter** turns every page into a JPG image you can download together, free, no sign-up. (The text in the images is not selectable.) https://voxsheet.com/pdf-tools/pdf-to-jpg
 #VoxSheet #PDFTools #FreeTools #OnlineTools
+
+
+## Today's tools — Dec 22, 2026
+
+**Long PDF with no page numbers?** Add Page Numbers to PDF stamps numbers on every page — pick the position, the number to start from, and the font size. Free, no sign-up: https://voxsheet.com/pdf-tools/add-page-numbers
+
+Note: the numbers are stamped permanently, and a cover page is not skipped automatically — set the start number where you want numbering to begin.
+
+**Need to mark a PDF as DRAFT or CONFIDENTIAL?** Add Watermark to PDF stamps your text diagonally across every page, with the opacity, colour and size you choose. Free, no sign-up: https://voxsheet.com/pdf-tools/watermark
+
+Note: this tool only adds a watermark — it cannot remove one, and a watermark is not a security feature.
+
+#VoxSheet #PDFTools #FreeTools #OnlineTools
