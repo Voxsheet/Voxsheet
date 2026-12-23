@@ -104,3 +104,9 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 - Need to send a Word document as a PDF? Word to PDF Converter turns your .docx paragraphs into plain PDF pages. Text only — formatting, images and tables are not preserved, so check the result before using it. Free, no sign-up: https://voxsheet.com/pdf-tools/word-to-pdf
 
 #VoxSheet #PDFTools #FreeTools #OnlineTools
+
+
+- Compress PDF — PDF too big to email or upload? Make it smaller, free, no sign-up. Image levels make text non-selectable; lossless keeps text selectable but usually saves less. https://voxsheet.com/pdf-tools/compress
+- Convert PDF to Grayscale — Turn colour pages black and white before printing, free, no sign-up. Pages become images, so text is no longer selectable; keep your colour original. https://voxsheet.com/pdf-tools/grayscale
+
+#VoxSheet #PDFTools #FreeTools #OnlineTools
