@@ -96,3 +96,11 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 - **Rotate PDF** — PDF pages sideways or upside down? Rotate PDF turns all pages, or only the pages you pick, by 90, 180 or 270 degrees. Free, no sign-up: https://voxsheet.com/pdf-tools/rotate
 
 #VoxSheet #PDFTools #FreeTools #OnlineTools
+
+
+## Today's tools — Dec 23, 2026
+
+- Need only part of a big PDF, not the whole file? Split PDF breaks one PDF into separate files by page ranges like 1-3, 4-6, or every N pages. The parts download together as one ZIP file. Free, no sign-up: https://voxsheet.com/pdf-tools/split
+- Need to send a Word document as a PDF? Word to PDF Converter turns your .docx paragraphs into plain PDF pages. Text only — formatting, images and tables are not preserved, so check the result before using it. Free, no sign-up: https://voxsheet.com/pdf-tools/word-to-pdf
+
+#VoxSheet #PDFTools #FreeTools #OnlineTools
