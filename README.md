@@ -110,3 +110,9 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 - Convert PDF to Grayscale — Turn colour pages black and white before printing, free, no sign-up. Pages become images, so text is no longer selectable; keep your colour original. https://voxsheet.com/pdf-tools/grayscale
 
 #VoxSheet #PDFTools #FreeTools #OnlineTools
+
+
+- Merge Images Online — Need two or more photos in one picture? Join them side by side or stacked, set the gap and background colour, then download as JPG or PNG, free, no sign-up. Honest limit: up to 20 images, 50 MB each; images are scaled and aligned, not cropped. https://voxsheet.com/image-tools/merge-images
+- PNG to SVG Converter — Logo gets blurry when you make it bigger? Trace a PNG or JPG logo into scalable SVG paths you can resize without pixelation, free, no sign-up. Honest limit: it is a trace, not a perfect copy — flat logos and icons work best, photos and gradients simplify poorly. https://voxsheet.com/image-tools/png-to-svg
+
+#VoxSheet #PhotoTools #FreeTools #OnlineTools
