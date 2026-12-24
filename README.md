@@ -116,3 +116,12 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 - PNG to SVG Converter — Logo gets blurry when you make it bigger? Trace a PNG or JPG logo into scalable SVG paths you can resize without pixelation, free, no sign-up. Honest limit: it is a trace, not a perfect copy — flat logos and icons work best, photos and gradients simplify poorly. https://voxsheet.com/image-tools/png-to-svg
 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
+
+
+## Today's tools — Dec 24, 2026
+
+- Photo Collage Maker — Want several photos in one picture to share? Combine 2–9 photos in a grid, side by side or stacked strips, set the spacing, rounded corners and background colour, then download as JPG or PNG, free, no sign-up. Honest limit: up to 9 photos, 50 MB each; grid photos are centre-cropped, so edges may be trimmed. https://voxsheet.com/image-tools/collage-maker
+
+- Photo Editor — Photo too dark, flat or dull? Apply a filter, fix brightness, contrast and colour, sharpen, rotate, flip or crop, then download as JPG or PNG, free, no sign-up. Honest limit: quick fixes for one photo up to 50 MB — no layers, brushes or text, so it is not a full Photoshop replacement. https://voxsheet.com/image-tools/photo-editor
+
+#VoxSheet #PhotoTools #FreeTools #OnlineTools
