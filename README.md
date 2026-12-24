@@ -132,3 +132,10 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 - Need your photo at an exact print size in cm, like 10 × 15 cm at 300 DPI? **Resize Image to cm** shows the exact pixel math and resizes it for printing — free, no sign-up: https://voxsheet.com/image-tools/resize-to-cm (it never upscales — if your photo is too small for the print size, it caps the resize and says so)
 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
+
+
+- Photo sideways or mirrored? **Rotate Image** turns it 90°, 180° or 270° and flips it left-right or top-bottom, free, no sign-up. Up to 20 images at once (50 MB each), same turn for all; PNG keeps it lossless, JPG or WebP re-encodes a little: https://voxsheet.com/image-tools/rotate-flip
+
+- Photo needs a clean frame without losing its edges? **Add Border to Image** adds a colour border around it, free, no sign-up. The border adds pixels, so your photo is never cropped or scaled, up to 20 images at once: https://voxsheet.com/image-tools/add-border
+
+#VoxSheet #PhotoTools #FreeTools #OnlineTools
