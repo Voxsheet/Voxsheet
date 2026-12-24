@@ -125,3 +125,10 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 - Photo Editor — Photo too dark, flat or dull? Apply a filter, fix brightness, contrast and colour, sharpen, rotate, flip or crop, then download as JPG or PNG, free, no sign-up. Honest limit: quick fixes for one photo up to 50 MB — no layers, brushes or text, so it is not a full Photoshop replacement. https://voxsheet.com/image-tools/photo-editor
 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
+
+
+- Need to hide a face, number plate or private detail in a photo before sharing it? **Pixelate Image** pixelates the whole photo or just one region you drag a box over — free, no sign-up: https://voxsheet.com/image-tools/pixelate (one image up to 50 MB; use big blocks for text/numbers, and crop passwords or ID numbers out entirely instead of pixelating them)
+
+- Need your photo at an exact print size in cm, like 10 × 15 cm at 300 DPI? **Resize Image to cm** shows the exact pixel math and resizes it for printing — free, no sign-up: https://voxsheet.com/image-tools/resize-to-cm (it never upscales — if your photo is too small for the print size, it caps the resize and says so)
+
+#VoxSheet #PhotoTools #FreeTools #OnlineTools
