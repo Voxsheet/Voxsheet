@@ -139,3 +139,11 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 - Photo needs a clean frame without losing its edges? **Add Border to Image** adds a colour border around it, free, no sign-up. The border adds pixels, so your photo is never cropped or scaled, up to 20 images at once: https://voxsheet.com/image-tools/add-border
 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
+
+
+## Today's tools — Dec 25, 2026
+
+- **Add Watermark to Image** — People sharing your photos without your name on them? Add your name, copyright line or logo to up to 20 images at once (50 MB each), in a corner or tiled across the whole photo. Honest limit: a corner mark is easy to crop out, so tile it if you want stronger protection. Free, no sign-up: https://voxsheet.com/image-tools/add-watermark
+- **App Icon Generator** — One logo but the app stores want many icon sizes? Drop one square image (1024x1024 works best) and get 15 iOS sizes plus 9 Android sizes in one ZIP. Honest limit: transparent areas are filled with a background colour you choose, because store icons must be opaque. Free, no sign-up: https://voxsheet.com/image-tools/app-icon-generator
+
+#VoxSheet #PhotoTools #FreeTools #OnlineTools
