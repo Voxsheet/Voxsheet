@@ -147,3 +147,9 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 - **App Icon Generator** — One logo but the app stores want many icon sizes? Drop one square image (1024x1024 works best) and get 15 iOS sizes plus 9 Android sizes in one ZIP. Honest limit: transparent areas are filled with a background colour you choose, because store icons must be opaque. Free, no sign-up: https://voxsheet.com/image-tools/app-icon-generator
 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
+
+
+- **Blur Face** — hide a face, number plate or text in one photo before you share it. You draw a box over each area yourself — there is no automatic face detection, so check the preview and use a strong setting for close-up faces. Free, no sign-up: https://voxsheet.com/image-tools/blur-face
+- **Change DPI** — set a PNG or JPG to 72, 150, 300 or 600 DPI so it prints at the right size. DPI is metadata only: pixels stay unchanged, no detail is added, and EXIF tags are not rewritten. Free, no sign-up: https://voxsheet.com/image-tools/change-dpi
+
+#VoxSheet #PhotoTools #FreeTools #OnlineTools
