@@ -153,3 +153,10 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 - **Change DPI** — set a PNG or JPG to 72, 150, 300 or 600 DPI so it prints at the right size. DPI is metadata only: pixels stay unchanged, no detail is added, and EXIF tags are not rewritten. Free, no sign-up: https://voxsheet.com/image-tools/change-dpi
 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
+
+
+
+- **EXIF Viewer** — See the camera, date, settings and GPS location (if present) hidden in your photo, then remove that data before sharing. Up to 20 photos at a time. Removing re-saves the photo (JPG at 95% quality, or PNG which is usually larger); PNG files have no EXIF to remove. Free, no sign-up: https://voxsheet.com/image-tools/exif-viewer
+- **Signature Background Remover** — Signed on paper but need it on a document? Turn a photo of your own signature (dark ink on plain paper) into a transparent PNG. It works by brightness, not AI, and does not verify identity. Free, no sign-up: https://voxsheet.com/image-tools/signature-background-remover
+
+#VoxSheet #PhotoTools #FreeTools #OnlineTools
