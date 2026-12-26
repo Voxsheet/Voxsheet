@@ -154,6 +154,12 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
 
+- Grainy, slightly soft photo? [Sharpen & Denoise Image](https://voxsheet.com/image-tools/denoise-sharpen) cleans up grain first, then crisps the edges — classic filters, not AI, so a badly out-of-focus shot stays soft. One photo up to 50 MB, free, no sign-up.
+- Need your logo or icon as a PNG at an exact size? [SVG to PNG Converter](https://voxsheet.com/image-tools/svg-to-png) renders up to 20 SVGs at any width up to 4000px with transparency kept — download each PNG or all as one ZIP, free, no sign-up.
+
+#VoxSheet #PhotoTools #FreeTools #OnlineTools
+
+
 ## Today's tools — Dec 25, 2026
 
 - **Add Watermark to Image** — People sharing your photos without your name on them? Add your name, copyright line or logo to up to 20 images at once (50 MB each), in a corner or tiled across the whole photo. Honest limit: a corner mark is easy to crop out, so tile it if you want stronger protection. Free, no sign-up: https://voxsheet.com/image-tools/add-watermark
