@@ -148,6 +148,12 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
 
+- **SVG Optimizer** — SVG logo or icon file too heavy for your website? SVG Optimizer removes comments, metadata and editor bloat and rounds coordinates, with a before/after preview — no shapes removed, scripts always removed, free, no sign-up: https://voxsheet.com/image-tools/compress-svg A hand-written minimal SVG may barely shrink, so keep your original if you still plan to edit it.
+
+- **Round Image Corners** — Photo corners too sharp for your design? Round Image Corners softens them with a slider, or cuts a full circle, and downloads a PNG with transparent corners — free, no sign-up: https://voxsheet.com/image-tools/round-corners One image at a time (up to 50 MB), PNG only so corners stay transparent; full circle cuts to a square, so a rectangle loses its longer sides.
+
+#VoxSheet #PhotoTools #FreeTools #OnlineTools
+
 ## Today's tools — Dec 25, 2026
 
 - **Add Watermark to Image** — People sharing your photos without your name on them? Add your name, copyright line or logo to up to 20 images at once (50 MB each), in a corner or tiled across the whole photo. Honest limit: a corner mark is easy to crop out, so tile it if you want stronger protection. Free, no sign-up: https://voxsheet.com/image-tools/add-watermark
