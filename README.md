@@ -141,6 +141,13 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
 
 
+## Today's tools — Dec 26, 2026
+
+- Photo fits one platform but gets cropped on another? **Social Media Image Resizer** makes all 16 sizes for Instagram, YouTube, Facebook, LinkedIn and X from one image — free, no sign-up: https://voxsheet.com/image-tools/social-resizer (Fill crops the edges to fill the frame; Fit shows the whole image with bars. Upscaling a small image makes it soft and is flagged.)
+- Short video moment you want to share as a looping GIF? **Video to GIF Converter** trims your clip and turns it into an animated GIF in your browser — free, no sign-up: https://voxsheet.com/image-tools/video-to-gif (GIFs have no sound and only 256 colours, so keep clips short — under 10 seconds is best; large clips take a while.)
+
+#VoxSheet #PhotoTools #FreeTools #OnlineTools
+
 ## Today's tools — Dec 25, 2026
 
 - **Add Watermark to Image** — People sharing your photos without your name on them? Add your name, copyright line or logo to up to 20 images at once (50 MB each), in a corner or tiled across the whole photo. Honest limit: a corner mark is easy to crop out, so tile it if you want stronger protection. Free, no sign-up: https://voxsheet.com/image-tools/add-watermark
