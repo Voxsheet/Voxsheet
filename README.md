@@ -153,6 +153,11 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
 
+- **Favicon Generator** — Website tab shows a blank icon? Favicon Generator turns your logo into a real favicon.ico (16, 32, 48 px) plus Apple and web app icons in one ZIP. Free, no sign-up: https://voxsheet.com/image-tools/favicon-generator (Non-square logos are centre-cropped, and fine detail disappears at tiny 16 px size, so a simple bold square logo works best.)
+- **GIF Maker** — Want your photos to move in a loop? GIF Maker turns 2-20 images into a looping GIF. Free, no sign-up, no watermark: https://voxsheet.com/image-tools/gif-maker (A GIF has no sound and only 256 colours per frame, so photo GIFs can be big.)
+
+#VoxSheet #PhotoTools #FreeTools #OnlineTools
+
 ## Today's tools — Dec 26, 2026
 
 - Photo fits one platform but gets cropped on another? **Social Media Image Resizer** makes all 16 sizes for Instagram, YouTube, Facebook, LinkedIn and X from one image — free, no sign-up: https://voxsheet.com/image-tools/social-resizer (Fill crops the edges to fill the frame; Fit shows the whole image with bars. Upscaling a small image makes it soft and is flagged.)
