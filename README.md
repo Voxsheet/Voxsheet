@@ -148,6 +148,11 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
 
+- **Crop Image** — Photo has extra parts you do not want? Crop Image cuts the photo to just the part you want. Drag the box, pick 1:1, 4:3, 16:9 or 3:2, or type exact pixels, then download JPG, PNG or WebP. One image at a time, up to 50 MB. JPG saving loses a little quality; PNG and WebP keep every pixel. Free, no sign-up: https://voxsheet.com/image-tools/crop
+- **Crop Image to Circle** — Need a round profile picture? Crop Image to Circle cuts your photo into a circle with clear corners. Drag and zoom, pick 256, 512 or 1024 px, then download a transparent PNG. It must be PNG, not JPG, or the corners turn white. Free, no sign-up: https://voxsheet.com/image-tools/circle-crop
+
+#VoxSheet #PhotoTools #FreeTools #OnlineTools
+
 ## Today's tools — Dec 26, 2026
 
 - Photo fits one platform but gets cropped on another? **Social Media Image Resizer** makes all 16 sizes for Instagram, YouTube, Facebook, LinkedIn and X from one image — free, no sign-up: https://voxsheet.com/image-tools/social-resizer (Fill crops the edges to fill the frame; Fit shows the whole image with bars. Upscaling a small image makes it soft and is flagged.)
