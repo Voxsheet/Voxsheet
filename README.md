@@ -141,6 +141,13 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
 
 
+## Today's tools — Dec 27, 2026
+
+- **Blur Background of Photo** — Busy background stealing attention from your subject? Keep the person or product sharp and soften everything behind it for a portrait look. You draw the sharp area yourself — there is no automatic subject detection — then download at full size as JPG or PNG. Free, no sign-up: https://voxsheet.com/image-tools/blur-background
+- **Color Palette From Image** — Love the colours in a photo but do not know their codes? Get 4 to 10 main colours from your image with HEX and RGB codes, and click a colour to copy it. Each colour is an average of similar pixels, not one exact pixel. Free, no sign-up: https://voxsheet.com/image-tools/colour-palette
+
+#VoxSheet #PhotoTools #FreeTools #OnlineTools
+
 ## Today's tools — Dec 26, 2026
 
 - Photo fits one platform but gets cropped on another? **Social Media Image Resizer** makes all 16 sizes for Instagram, YouTube, Facebook, LinkedIn and X from one image — free, no sign-up: https://voxsheet.com/image-tools/social-resizer (Fill crops the edges to fill the frame; Fit shows the whole image with bars. Upscaling a small image makes it soft and is flagged.)
