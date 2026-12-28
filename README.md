@@ -141,6 +141,16 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
 
 
+### Today's tools — Dec 28, 2026
+
+iPhone photo will not open on Windows or an older device? Convert it to a format that opens everywhere.
+
+- **HEIC to JPG Converter** — turn iPhone HEIC/HEIF photos into JPG files that open everywhere. Up to 20 photos at a time, 50 MB each, quality slider (85% is a good default), download each JPG or all as one ZIP. JPG is often larger than HEIC — this is for compatibility, not a smaller file. Runs in your browser, photos are never uploaded. Free, no sign-up: https://voxsheet.com/image-tools/heic-to-jpg
+- **HEIC to PNG Converter** — turn iPhone HEIC/HEIF photos into lossless PNG files that keep transparency and every pixel exact, best for editing. Up to 20 photos at a time, 50 MB each, download each PNG or all as one ZIP. PNG is usually much bigger than HEIC. Runs in your browser, photos are never uploaded. Free, no sign-up: https://voxsheet.com/image-tools/heic-to-png
+
+#VoxSheet #PhotoTools #FreeTools #OnlineTools
+
+
 ## Today's tools — Dec 27, 2026
 
 - **Blur Background of Photo** — Busy background stealing attention from your subject? Keep the person or product sharp and soften everything behind it for a portrait look. You draw the sharp area yourself — there is no automatic subject detection — then download at full size as JPG or PNG. Free, no sign-up: https://voxsheet.com/image-tools/blur-background
