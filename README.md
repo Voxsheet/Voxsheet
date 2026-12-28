@@ -1,6 +1,6 @@
 # VoxSheet
 
-Your life companion — 2,600+ free online tools in one place.
+Your life companion — 8,000+ free online tools in one place.
 
 PDFs, images, calculators, converters, developer, business and education tools. Free, no account, and browser-based tools keep your files on your device.
 
