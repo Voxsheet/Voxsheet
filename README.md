@@ -150,6 +150,11 @@ iPhone photo will not open on Windows or an older device? Convert it to a format
 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
 
+- **Image Converter** — Form or site rejects your image format, like a WebP it will not accept? Convert JPG, PNG and WebP between each other, with AVIF, GIF and BMP also accepted as inputs. Up to 20 images at once, 50 MB each, quality slider for JPG/WebP (90% default), download one by one or all as one ZIP. Note: an animated GIF keeps only its first frame, JPG cannot keep transparency (transparent areas become white), and JPG to PNG does not restore lost detail. Runs in your browser, images never leave your device. Free, no sign-up: https://voxsheet.com/image-tools/convert
+- **Image Splitter** — Need one photo cut into equal tiles for a grid? Split it into a grid, rows or columns — up to 100 tiles (1–10 rows and columns, so 3×3 makes 9) — with a preview of the cut lines and tile sizes. Download PNG or JPG tiles one by one or all as one ZIP. Tiles can differ by a pixel or two, as the last row and column absorb leftover pixels. Runs in your browser, your image never leaves your device. Free, no sign-up: https://voxsheet.com/image-tools/split-image
+
+#VoxSheet #PhotoTools #FreeTools #OnlineTools
+
 
 ## Today's tools — Dec 27, 2026
 
