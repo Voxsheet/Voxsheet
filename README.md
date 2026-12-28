@@ -156,6 +156,12 @@ iPhone photo will not open on Windows or an older device? Convert it to a format
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
 
 
+- **Image to Base64 Converter** — Need a small icon or logo inside your HTML or CSS instead of a separate file? Convert one image (up to 50 MB) to a data URI, plain Base64, a CSS background snippet or an HTML img tag, then copy it or download it as a .txt file. Honest limit: Base64 text is about 33% bigger than the image file, so it suits small graphics, not large photos. Runs in your browser, your image is never uploaded. Free, no sign-up: https://voxsheet.com/image-tools/image-to-base64
+
+- **Image to PDF Converter** — Form portal wants one PDF, but you only have photos or scans? Combine up to 20 images (50 MB each) into one PDF, one image per page, drag them into page order, and pick fit-to-image, A4 or US Letter — no watermark. Honest limit: images go in as pictures, so the PDF has no searchable text, and WebP and other non-JPG/PNG formats are stored as JPEG at 92% quality. Runs in your browser, your images never leave your device. Free, no sign-up: https://voxsheet.com/image-tools/images-to-pdf
+
+#VoxSheet #PhotoTools #FreeTools #OnlineTools
+
 ## Today's tools — Dec 27, 2026
 
 - **Blur Background of Photo** — Busy background stealing attention from your subject? Keep the person or product sharp and soften everything behind it for a portrait look. You draw the sharp area yourself — there is no automatic subject detection — then download at full size as JPG or PNG. Free, no sign-up: https://voxsheet.com/image-tools/blur-background
