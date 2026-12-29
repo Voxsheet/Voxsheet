@@ -149,6 +149,11 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
 
 
+- **[Meme Generator](https://voxsheet.com/image-tools/meme-generator)** — Want a funny caption on a photo? Upload a JPG, PNG, WebP, GIF, BMP or AVIF up to 50 MB, add top and bottom text in classic Impact style, drag it anywhere, and adjust font size, outline and color, then download JPG or PNG. Still images only, not animated GIF. It runs in your browser and your image is never uploaded. Free, no sign-up, no watermark.
+- **[Passport Size Photo Maker](https://voxsheet.com/image-tools/passport-photo)** — Need an ID photo at an exact size? Crop a photo to 35×45mm (the default), US 2×2in and more presets, or a custom size in mm, at 300 DPI, and make a print sheet of copies on A4 or 4×6 as an image, not a PDF — print at 100% scale. The white background option only fills transparent areas; it does not remove an existing background. The tool makes the size exact but cannot guarantee office acceptance, as pose, lighting and background rules vary. Your photo never leaves your device. Free, no sign-up, no watermark.
+
+#VoxSheet #PhotoTools #FreeTools #OnlineTools
+
 ### Today's tools — Dec 28, 2026
 
 iPhone photo will not open on Windows or an older device? Convert it to a format that opens everywhere.
