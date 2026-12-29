@@ -141,6 +141,14 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
 
 
+### Today's tools — Dec 29, 2026
+
+- **[Image to Text Converter](https://voxsheet.com/image-tools/image-to-text)** — Text stuck in a screenshot, scan or photo you cannot copy? It turns English printed text into editable text you can copy or download as .txt — up to 20 images, 50 MB each, in your browser so images are never uploaded, free with no sign-up. Check the result before using it: handwriting is unreliable and blurry or low-contrast text reads poorly.
+- **[Invert Image Colors](https://voxsheet.com/image-tools/colour-adjust)** — Need a photo negative, or a black logo turned white for a dark background? It flips every colour with one slider, and also adjusts brightness, contrast, saturation, hue, grayscale and sepia — one image up to 50 MB, full-size PNG or JPG download (PNG keeps transparency), in your browser, free with no sign-up.
+
+#VoxSheet #PhotoTools #FreeTools #OnlineTools
+
+
 ### Today's tools — Dec 28, 2026
 
 iPhone photo will not open on Windows or an older device? Convert it to a format that opens everywhere.
