@@ -154,6 +154,12 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
 
+
+- **[Age Calculator](https://voxsheet.com/calculators/age-calculator)** — Need your exact age, not just the year difference? Enter your date of birth to get your age in years, months and days, plus total months, weeks, days, hours and minutes and your next birthday. You can also set an "as of" date (leave it blank for today), compare two ages, or check a future date. It counts calendar days including leap years, runs in your browser, and your inputs are not uploaded. Note: official eligibility rules may count age differently, and a one-day difference can occur depending on whether the starting day is included. Free, no sign-up: https://voxsheet.com/calculators/age-calculator
+- **[Discount Calculator](https://voxsheet.com/calculators/discount-calculator)** — Sale price unclear? Enter any two of the original price, discount % and sale price to find the third, see how much you save, work back to the original price, or add a second stacked discount. It runs in your browser and nothing is sent anywhere. Note: tax, shipping or fees may be added afterwards and are not part of the discount, and double discounts multiply rather than add — 20% then 10% is 28% off in total, not 30%. Free, no sign-up: https://voxsheet.com/calculators/discount-calculator
+
+#VoxSheet #Calculators #FreeTools #OnlineTools
+
 ### Today's tools — Dec 28, 2026
 
 iPhone photo will not open on Windows or an older device? Convert it to a format that opens everywhere.
