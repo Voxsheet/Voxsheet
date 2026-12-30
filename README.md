@@ -141,6 +141,15 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
 
 
+### Today's tools — Dec 30, 2026
+
+Fractions giving you trouble in homework or a recipe? **Fraction Calculator** adds, subtracts, multiplies and divides two fractions, simplifies the answer to lowest terms, and shows it as a decimal and percentage too — free, no sign-up: https://voxsheet.com/calculators/fraction-calculator
+
+Need to know how much a box, tank or ball can hold? **Volume Calculator** finds the volume and surface area of 11 shapes — cube, box, sphere, cylinder, cone and more — and shows the formula for every result, free, no sign-up: https://voxsheet.com/calculators/volume-calculator
+
+#VoxSheet #MathTools #Calculator #FreeTools
+
+
 ### Today's tools — Dec 29, 2026
 
 - **[Image to Text Converter](https://voxsheet.com/image-tools/image-to-text)** — Text stuck in a screenshot, scan or photo you cannot copy? It turns English printed text into editable text you can copy or download as .txt — up to 20 images, 50 MB each, in your browser so images are never uploaded, free with no sign-up. Check the result before using it: handwriting is unreliable and blurry or low-contrast text reads poorly.
