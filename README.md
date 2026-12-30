@@ -149,6 +149,11 @@ Need to know how much a box, tank or ball can hold? **Volume Calculator** finds 
 
 #VoxSheet #MathTools #Calculator #FreeTools
 
+- **Hours Calculator** — Working out a shift for a timesheet? Enter the start and end times and any unpaid break to get the hours and minutes, plus decimal hours. If the end time is earlier than the start, it counts as the next day. Free, no sign-up: https://voxsheet.com/calculators/hours-calculator
+- **Speed Calculator** — Need speed, distance or time? Enter any two to find the third, or convert between km/h, mph, m/s, ft/s and knots, with running pace shown. It gives average speed, so it does not show the speed at every moment. Free, no sign-up: https://voxsheet.com/calculators/speed-calculator
+
+#VoxSheet #Calculator #FreeTools #OnlineTools
+
 
 ### Today's tools — Dec 29, 2026
 
