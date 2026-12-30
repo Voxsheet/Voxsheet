@@ -155,6 +155,12 @@ Need to know how much a box, tank or ball can hold? **Volume Calculator** finds 
 #VoxSheet #Calculator #FreeTools #OnlineTools
 
 
+- Need a fair heads-or-tails call with no coin handy? **Coin Flip** lets you call Heads or Tails, or flip 10 or 100 at once to watch counts settle near half and half — free, no sign-up: https://voxsheet.com/calculators/coin-flip (history stays in the page only; past flips do not change the next 50/50 flip)
+- No dice for your game? **Dice Roller** rolls up to 100 dice at once, each with 2 to 100 sides, and shows the total, range and average — free, no sign-up: https://voxsheet.com/calculators/dice-roller
+
+#VoxSheet #DiceRoller #CoinFlip #FreeTools
+
+
 ### Today's tools — Dec 29, 2026
 
 - **[Image to Text Converter](https://voxsheet.com/image-tools/image-to-text)** — Text stuck in a screenshot, scan or photo you cannot copy? It turns English printed text into editable text you can copy or download as .txt — up to 20 images, 50 MB each, in your browser so images are never uploaded, free with no sign-up. Check the result before using it: handwriting is unreliable and blurry or low-contrast text reads poorly.
