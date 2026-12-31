@@ -141,6 +141,13 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
 
 
+### Today's tools — Dec 31, 2026
+
+- Know only part of a triangle and need the rest? [Triangle Calculator](https://voxsheet.com/calculators/triangle-calculator) solves it from three known pieces — three sides, two sides with the angle between them, or two angles with the side between them — and gives all sides, angles, area, perimeter and type, free, no sign-up, in your browser. Honest limit: you need those three known pieces, and three sides only form a triangle if the two shorter sides add up to more than the longest.
+- Need to know how steep a line, ramp or roof really is? [Slope Calculator](https://voxsheet.com/calculators/slope-calculator) works from two points, a point and slope, rise and run, percent grade, angle or a 1:n ratio, and shows the slope in every form with the line equation, free, no sign-up, in your browser. Honest limit: rise and run must be in the same unit and run is the horizontal distance, not the length along the slope; a vertical line has undefined slope.
+
+#VoxSheet #MathTools #Calculator #FreeTools
+
 ### Today's tools — Dec 30, 2026
 
 Fractions giving you trouble in homework or a recipe? **Fraction Calculator** adds, subtracts, multiplies and divides two fractions, simplifies the answer to lowest terms, and shows it as a decimal and percentage too — free, no sign-up: https://voxsheet.com/calculators/fraction-calculator
