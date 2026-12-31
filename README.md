@@ -154,6 +154,12 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 
 #VoxSheet #MathTools #Calculator #FreeTools
 
+- **Stopwatch Timer Alarm** — Need to time laps, count down a few minutes, or set a quick alarm without installing an app? This free stopwatch (with laps), countdown timer (1/5/10/15/30-minute presets or custom) and time-of-day alarm run in your browser with no sign-up. Honest limit: keep the tab open — closing it or letting the browser suspend it stops the stopwatch, pauses the countdown and silences the alarm, and it is for everyday use, not precision timing. https://voxsheet.com/daily-life-tools/stopwatch-timer-alarm
+
+- **Pomodoro Timer** — Studying or working in focused sprints? Focus 25 minutes, break 5, with a long break after every 4th session — lengths adjustable, session counter and optional chime included, free with no sign-up. Honest limit: keep the tab open — closing or suspending it pauses the countdown, and only the completed-session count is saved on reload (the timer restarts at full length). https://voxsheet.com/education-tools/pomodoro-timer
+
+#VoxSheet #Pomodoro #FocusTimer #FreeTools
+
 ### Today's tools — Dec 30, 2026
 
 Fractions giving you trouble in homework or a recipe? **Fraction Calculator** adds, subtracts, multiplies and divides two fractions, simplifies the answer to lowest terms, and shows it as a decimal and percentage too — free, no sign-up: https://voxsheet.com/calculators/fraction-calculator
