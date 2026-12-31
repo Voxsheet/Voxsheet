@@ -148,6 +148,12 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 
 #VoxSheet #MathTools #Calculator #FreeTools
 
+- Stuck solving ax² + bx + c = 0 by hand? **Quadratic Formula Calculator** gives the roots, discriminant, vertex and axis of symmetry, free, no sign-up, in your browser: https://voxsheet.com/calculators/quadratic-formula-calculator Honest limit: a must not be zero (then it is not quadratic), and if the discriminant is negative the roots are complex, so the curve never touches the x-axis.
+
+- Need sin, log, powers or roots and no calculator app handy? **Scientific Calculator** does trigonometry, logarithms, powers, roots, factorials and constants like pi and e, free, no sign-up, in your browser: https://voxsheet.com/calculators/scientific-calculator Honest limit: check degree vs radian mode matches your problem (sin 90 is 1 in degrees, about 0.894 in radians), and use parentheses where an expression could be read two ways.
+
+#VoxSheet #MathTools #Calculator #FreeTools
+
 ### Today's tools — Dec 30, 2026
 
 Fractions giving you trouble in homework or a recipe? **Fraction Calculator** adds, subtracts, multiplies and divides two fractions, simplifies the answer to lowest terms, and shows it as a decimal and percentage too — free, no sign-up: https://voxsheet.com/calculators/fraction-calculator
