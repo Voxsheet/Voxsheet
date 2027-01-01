@@ -155,6 +155,12 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 #VoxSheet #Calculator #HomeTools #FreeTools
 
 
+- Not sure how many cans of paint a room really needs? **Paint Calculator** works out litres, gallons and cans from room size, doors, windows and coats — free, no sign-up: https://voxsheet.com/home-tools/paint-calculator The coverage rate on your tin beats any default, and rough or unprimed walls drink more paint.
+- Planning a trip and want the fuel bill before you leave? **Fuel Cost Calculator** estimates fuel used and trip cost from distance, efficiency and fuel price — free, no sign-up: https://voxsheet.com/calculators/fuel-cost-calculator Keep units consistent (mpg vs litres per 100 km), and real fuel use varies with driving and load.
+
+#VoxSheet #Calculator #HomeTools #FreeTools
+
+
 ### Today's tools — Dec 31, 2026
 
 - Know only part of a triangle and need the rest? [Triangle Calculator](https://voxsheet.com/calculators/triangle-calculator) solves it from three known pieces — three sides, two sides with the angle between them, or two angles with the side between them — and gives all sides, angles, area, perimeter and type, free, no sign-up, in your browser. Honest limit: you need those three known pieces, and three sides only form a triangle if the two shorter sides add up to more than the longest.
