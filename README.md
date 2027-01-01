@@ -149,6 +149,12 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 #VoxSheet #Calculator #HomeTools #FreeTools
 
 
+- Not sure how much carpet to buy, or how roll width, seams and underlay affect the amount? **Carpet Calculator** works it out from your room size before you order — free, no sign-up: https://voxsheet.com/calculators/carpet-calculator Honest limit: rooms are treated as rectangles, so measure alcoves or L-shapes in sections; pile direction or pattern may force the other laying direction, and gripper is full perimeter, so subtract doorways.
+- Wondering how much curtain fabric or how many panels to buy for your rod width and drop? **Curtain Size Calculator** works out the fabric and panels you need before you order — free, no sign-up: https://voxsheet.com/calculators/curtain-size-calculator Honest limit: pattern repeats and shrinkage need extra fabric beyond the figure, and panels are rounded up to whole fabric widths.
+
+#VoxSheet #Calculator #HomeTools #FreeTools
+
+
 ### Today's tools — Dec 31, 2026
 
 - Know only part of a triangle and need the rest? [Triangle Calculator](https://voxsheet.com/calculators/triangle-calculator) solves it from three known pieces — three sides, two sides with the angle between them, or two angles with the side between them — and gives all sides, angles, area, perimeter and type, free, no sign-up, in your browser. Honest limit: you need those three known pieces, and three sides only form a triangle if the two shorter sides add up to more than the longest.
