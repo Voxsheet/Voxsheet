@@ -141,6 +141,14 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
 
 
+### Today's tools — Jan 1, 2027
+
+- Not sure what that heater, AC or appliance costs to run? **Electricity Calculator** works out the energy used and the cost from the watts, hours a day and your price per kilowatt-hour — free, no sign-up: https://voxsheet.com/calculators/electricity-calculator Honest limit: the result uses the watts, hours and price you enter, and actual power draw varies, so treat it as a close estimate.
+- Ordering concrete and worried about running short mid-pour? **Concrete Calculator** estimates the volume and bag count for a slab or column before you order — free, no sign-up: https://voxsheet.com/calculators/concrete-calculator Honest limit: add about 10% for waste, uneven ground wastes more, so round up rather than down.
+
+#VoxSheet #Calculator #HomeTools #FreeTools
+
+
 ### Today's tools — Dec 31, 2026
 
 - Know only part of a triangle and need the rest? [Triangle Calculator](https://voxsheet.com/calculators/triangle-calculator) solves it from three known pieces — three sides, two sides with the angle between them, or two angles with the side between them — and gives all sides, angles, area, perimeter and type, free, no sign-up, in your browser. Honest limit: you need those three known pieces, and three sides only form a triangle if the two shorter sides add up to more than the longest.
