@@ -148,6 +148,12 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 
 #VoxSheet #HomeTools #Calculator #FreeTools
 
+- Need the total floor area before ordering flooring or paint? [Square Footage Calculator](https://voxsheet.com/home-tools/square-footage-calculator) adds up room by room from length and width, in square metres and square feet — free, no sign-up, in your browser. Honest limit: rooms are treated as rectangles, and it does not measure anything — a wrong tape measurement gives a wrong total.
+
+- Insulating an attic and not sure how thick it needs to be or how many bags to buy? [Insulation Calculator](https://voxsheet.com/home-tools/insulation-calculator) works out thickness and batts, bags or boards from your target R-value — free, no sign-up, in your browser. Honest limit: the exact R-value figure on the label you buy is the one that counts, and local code governs the minimum you must meet.
+
+#VoxSheet #HomeTools #Calculator #FreeTools
+
 ### Today's tools — Jan 1, 2027
 
 - Not sure what that heater, AC or appliance costs to run? **Electricity Calculator** works out the energy used and the cost from the watts, hours a day and your price per kilowatt-hour — free, no sign-up: https://voxsheet.com/calculators/electricity-calculator Honest limit: the result uses the watts, hours and price you enter, and actual power draw varies, so treat it as a close estimate.
