@@ -154,6 +154,11 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 
 #VoxSheet #HomeTools #Calculator #FreeTools
 
+- Room feels dim even with the lights on? [Lighting Lumen Calculator](https://voxsheet.com/home-tools/lighting-lumen-calculator) works out the lumens a room needs from its size and use — free, no sign-up, right in your browser. Honest limit: it plans average brightness only, so dark spots in corners can still hide.
+- How many tiles and boxes will that floor really take? [Tile & Flooring Calculator](https://voxsheet.com/home-tools/tile-flooring-calculator) estimates tiles, boxes and cost from the room and tile size — free, no sign-up, right in your browser. Honest limit: the waste figure is a planning allowance, so check the box label for tiles per box and coverage before ordering.
+
+#VoxSheet #HomeTools #Calculator #FreeTools
+
 ### Today's tools — Jan 1, 2027
 
 - Not sure what that heater, AC or appliance costs to run? **Electricity Calculator** works out the energy used and the cost from the watts, hours a day and your price per kilowatt-hour — free, no sign-up: https://voxsheet.com/calculators/electricity-calculator Honest limit: the result uses the watts, hours and price you enter, and actual power draw varies, so treat it as a close estimate.
