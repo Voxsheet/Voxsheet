@@ -141,6 +141,13 @@ Note: this tool only adds a watermark — it cannot remove one, and a watermark 
 #VoxSheet #PhotoTools #FreeTools #OnlineTools
 
 
+### Today's tools — Jan 2, 2027
+
+- Building a fence and not sure how many posts, panels and bags of concrete to buy? [Fence Calculator](https://voxsheet.com/home-tools/fence-calculator) works it out from your fence length, post spacing and gates — free, no sign-up, in your browser. Honest limit: slopes and uneven ground are not modelled, and it does not check buried utilities — have them marked before you dig.
+- Boarding a room and guessing sheets, mud, tape and screws? [Drywall Calculator](https://voxsheet.com/home-tools/drywall-calculator) turns your wall and ceiling area into a shopping list — free, no sign-up, in your browser. Honest limit: the finishing figures are editable rules of thumb, not a manufacturer's specification.
+
+#VoxSheet #HomeTools #Calculator #FreeTools
+
 ### Today's tools — Jan 1, 2027
 
 - Not sure what that heater, AC or appliance costs to run? **Electricity Calculator** works out the energy used and the cost from the watts, hours a day and your price per kilowatt-hour — free, no sign-up: https://voxsheet.com/calculators/electricity-calculator Honest limit: the result uses the watts, hours and price you enter, and actual power draw varies, so treat it as a close estimate.
